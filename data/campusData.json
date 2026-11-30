@@ -1,0 +1,501 @@
+{
+  "stores": [
+    {
+      "id": "store-1",
+      "name": "Cafeteria",
+      "category": "Food",
+      "prepTimeMinutes": 15,
+      "openTime": "07:30",
+      "closeTime": "17:00",
+      "logo": "https://img.icons8.com/color/96/restaurant.png",
+      "description": "Fresh sandwiches, salads, and hot campus meals."
+    },
+    {
+      "id": "store-2",
+      "name": "Coffee Corner",
+      "category": "Drinks",
+      "prepTimeMinutes": 8,
+      "openTime": "07:00",
+      "closeTime": "18:30",
+      "logo": "https://img.icons8.com/color/96/cafe.png",
+      "description": "Espresso, iced coffee, tea, and pastries."
+    },
+    {
+      "id": "store-3",
+      "name": "Bookstore & Stationery",
+      "category": "Stationery",
+      "prepTimeMinutes": 10,
+      "openTime": "08:00",
+      "closeTime": "16:00",
+      "logo": "https://img.icons8.com/color/96/books.png",
+      "description": "Notebooks, pens, calculators, and lab supplies."
+    },
+    {
+      "id": "store-4",
+      "name": "Printing Office",
+      "category": "Printing",
+      "prepTimeMinutes": 12,
+      "openTime": "08:00",
+      "closeTime": "17:30",
+      "logo": "https://img.icons8.com/color/96/print.png",
+      "description": "Black & white or color printing, and binding."
+    }
+  ],
+  "products": [
+    {
+      "id": "prod-1",
+      "storeId": "store-1",
+      "category": "Sandwiches",
+      "name": "Chicken Escalope Sandwich",
+      "price": 4.5,
+      "inStock": true,
+      "image": "https://img.icons8.com/color/96/sandwich.png",
+      "sizes": [
+        { "label": "Regular", "extraPrice": 0 },
+        { "label": "Large Baguette", "extraPrice": 1.0 }
+      ],
+      "extras": [
+        { "label": "Extra Cheese", "extraPrice": 0.5 },
+        { "label": "Extra Garlic", "extraPrice": 0.25 },
+        { "label": "Pickles", "extraPrice": 0 }
+      ]
+    },
+    {
+      "id": "prod-2",
+      "storeId": "store-1",
+      "category": "Sandwiches",
+      "name": "Halloumi & Pesto Panini",
+      "price": 3.75,
+      "inStock": true,
+      "image": "https://img.icons8.com/color/96/cheese.png",
+      "sizes": [
+        { "label": "Regular", "extraPrice": 0 },
+        { "label": "Large", "extraPrice": 0.75 }
+      ],
+      "extras": [
+        { "label": "Extra Olives", "extraPrice": 0.25 },
+        { "label": "Tomatoes", "extraPrice": 0 }
+      ]
+    },
+    {
+      "id": "prod-3",
+      "storeId": "store-1",
+      "category": "Sandwiches",
+      "name": "Tuna & Corn Baguette",
+      "price": 4.0,
+      "inStock": true,
+      "image": "https://img.icons8.com/color/96/baguette.png",
+      "sizes": [
+        { "label": "Regular", "extraPrice": 0 },
+        { "label": "Large", "extraPrice": 1.0 }
+      ],
+      "extras": [
+        { "label": "Extra Corn", "extraPrice": 0.25 },
+        { "label": "No Mayo", "extraPrice": 0 }
+      ]
+    },
+    {
+      "id": "prod-4",
+      "storeId": "store-1",
+      "category": "Sandwiches",
+      "name": "Turkey & Cheese Croissant",
+      "price": 3.25,
+      "inStock": false,
+      "image": "https://img.icons8.com/color/96/croissant.png",
+      "sizes": [
+        { "label": "Standard", "extraPrice": 0 }
+      ],
+      "extras": [
+        { "label": "Extra Swiss Cheese", "extraPrice": 0.5 }
+      ]
+    },
+    {
+      "id": "prod-5",
+      "storeId": "store-1",
+      "category": "Salads",
+      "name": "Caesar Salad Bowl",
+      "price": 4.75,
+      "inStock": true,
+      "image": "https://img.icons8.com/color/96/salad.png",
+      "sizes": [
+        { "label": "Regular Bowl", "extraPrice": 0 },
+        { "label": "Large Bowl", "extraPrice": 1.25 }
+      ],
+      "extras": [
+        { "label": "Grilled Chicken", "extraPrice": 1.0 },
+        { "label": "Extra Parmesan", "extraPrice": 0.5 }
+      ]
+    },
+    {
+      "id": "prod-6",
+      "storeId": "store-1",
+      "category": "Salads",
+      "name": "Greek Feta Salad",
+      "price": 4.0,
+      "inStock": true,
+      "image": "https://img.icons8.com/color/96/lettuce.png",
+      "sizes": [
+        { "label": "Regular Bowl", "extraPrice": 0 },
+        { "label": "Large Bowl", "extraPrice": 1.0 }
+      ],
+      "extras": [
+        { "label": "Extra Feta", "extraPrice": 0.5 }
+      ]
+    },
+    {
+      "id": "prod-7",
+      "storeId": "store-1",
+      "category": "Snacks",
+      "name": "Zaatar Manouche",
+      "price": 1.5,
+      "inStock": true,
+      "image": "https://img.icons8.com/color/96/flatbread.png",
+      "sizes": [
+        { "label": "Standard", "extraPrice": 0 }
+      ],
+      "extras": [
+        { "label": "Vegetables Plate", "extraPrice": 0.5 },
+        { "label": "Labneh Add-on", "extraPrice": 0.75 }
+      ]
+    },
+    {
+      "id": "prod-8",
+      "storeId": "store-1",
+      "category": "Snacks",
+      "name": "Bottled Water",
+      "price": 0.5,
+      "inStock": true,
+      "image": "https://img.icons8.com/color/96/water-bottle.png",
+      "sizes": [
+        { "label": "500ml", "extraPrice": 0 },
+        { "label": "1.5L", "extraPrice": 0.5 }
+      ],
+      "extras": [
+        { "label": "Cold", "extraPrice": 0 }
+      ]
+    },
+    {
+      "id": "prod-9",
+      "storeId": "store-2",
+      "category": "Hot Drinks",
+      "name": "Caffe Latte",
+      "price": 2.5,
+      "inStock": true,
+      "image": "https://img.icons8.com/color/96/coffee-to-go.png",
+      "sizes": [
+        { "label": "Small", "extraPrice": 0 },
+        { "label": "Medium", "extraPrice": 0.5 },
+        { "label": "Large", "extraPrice": 1.0 }
+      ],
+      "extras": [
+        { "label": "Oat Milk", "extraPrice": 0.5 },
+        { "label": "Vanilla Syrup", "extraPrice": 0.4 },
+        { "label": "Extra Espresso Shot", "extraPrice": 0.6 }
+      ]
+    },
+    {
+      "id": "prod-10",
+      "storeId": "store-2",
+      "category": "Hot Drinks",
+      "name": "Cappuccino",
+      "price": 2.5,
+      "inStock": true,
+      "image": "https://img.icons8.com/color/96/cappuccino.png",
+      "sizes": [
+        { "label": "Small", "extraPrice": 0 },
+        { "label": "Medium", "extraPrice": 0.5 },
+        { "label": "Large", "extraPrice": 1.0 }
+      ],
+      "extras": [
+        { "label": "Extra Shot", "extraPrice": 0.6 },
+        { "label": "Cinnamon Topping", "extraPrice": 0 }
+      ]
+    },
+    {
+      "id": "prod-11",
+      "storeId": "store-2",
+      "category": "Hot Drinks",
+      "name": "Double Espresso",
+      "price": 1.75,
+      "inStock": true,
+      "image": "https://img.icons8.com/color/96/espresso-cup.png",
+      "sizes": [
+        { "label": "Single", "extraPrice": 0 },
+        { "label": "Double", "extraPrice": 0.5 }
+      ],
+      "extras": [
+        { "label": "Brown Sugar", "extraPrice": 0 }
+      ]
+    },
+    {
+      "id": "prod-12",
+      "storeId": "store-2",
+      "category": "Hot Drinks",
+      "name": "Green Tea Mint",
+      "price": 1.5,
+      "inStock": true,
+      "image": "https://img.icons8.com/color/96/tea-cup.png",
+      "sizes": [
+        { "label": "Regular Cup", "extraPrice": 0 },
+        { "label": "Large Cup", "extraPrice": 0.4 }
+      ],
+      "extras": [
+        { "label": "Honey", "extraPrice": 0.3 },
+        { "label": "Fresh Mint", "extraPrice": 0 }
+      ]
+    },
+    {
+      "id": "prod-13",
+      "storeId": "store-2",
+      "category": "Cold Drinks",
+      "name": "Iced Caramel Macchiato",
+      "price": 3.25,
+      "inStock": true,
+      "image": "https://img.icons8.com/color/96/iced-coffee.png",
+      "sizes": [
+        { "label": "Medium", "extraPrice": 0 },
+        { "label": "Large", "extraPrice": 0.75 }
+      ],
+      "extras": [
+        { "label": "Extra Caramel Drizzle", "extraPrice": 0.4 },
+        { "label": "Whipped Cream", "extraPrice": 0.5 }
+      ]
+    },
+    {
+      "id": "prod-14",
+      "storeId": "store-2",
+      "category": "Cold Drinks",
+      "name": "Fresh Orange Juice",
+      "price": 2.75,
+      "inStock": false,
+      "image": "https://img.icons8.com/color/96/orange-juice.png",
+      "sizes": [
+        { "label": "Regular", "extraPrice": 0 },
+        { "label": "Large", "extraPrice": 0.75 }
+      ],
+      "extras": [
+        { "label": "No Ice", "extraPrice": 0 }
+      ]
+    },
+    {
+      "id": "prod-15",
+      "storeId": "store-2",
+      "category": "Pastries",
+      "name": "Chocolate Muffin",
+      "price": 2.0,
+      "inStock": true,
+      "image": "https://img.icons8.com/color/96/muffin.png",
+      "sizes": [
+        { "label": "Standard", "extraPrice": 0 }
+      ],
+      "extras": [
+        { "label": "Warmed Up", "extraPrice": 0 }
+      ]
+    },
+    {
+      "id": "prod-16",
+      "storeId": "store-3",
+      "category": "Notebooks",
+      "name": "Spiral Notebook",
+      "price": 2.5,
+      "inStock": true,
+      "image": "https://img.icons8.com/color/96/spiral-bound-booklet.png",
+      "sizes": [
+        { "label": "A5 (80 pages)", "extraPrice": 0 },
+        { "label": "A4 (100 pages)", "extraPrice": 0.75 },
+        { "label": "A4 (200 pages)", "extraPrice": 1.5 }
+      ],
+      "extras": [
+        { "label": "Grid Pages", "extraPrice": 0 },
+        { "label": "Plastic Cover", "extraPrice": 0.5 }
+      ]
+    },
+    {
+      "id": "prod-17",
+      "storeId": "store-3",
+      "category": "Notebooks",
+      "name": "Hardcover Lab Journal",
+      "price": 3.5,
+      "inStock": true,
+      "image": "https://img.icons8.com/color/96/notebook.png",
+      "sizes": [
+        { "label": "A5", "extraPrice": 0 },
+        { "label": "A4", "extraPrice": 1.0 }
+      ],
+      "extras": [
+        { "label": "Bookmark Ribbon", "extraPrice": 0.25 }
+      ]
+    },
+    {
+      "id": "prod-18",
+      "storeId": "store-3",
+      "category": "Writing",
+      "name": "Blue Gel Pen Pack",
+      "price": 1.75,
+      "inStock": true,
+      "image": "https://img.icons8.com/color/96/ball-point-pen.png",
+      "sizes": [
+        { "label": "Pack of 3 (0.5mm)", "extraPrice": 0 },
+        { "label": "Pack of 5 (0.7mm)", "extraPrice": 1.0 }
+      ],
+      "extras": []
+    },
+    {
+      "id": "prod-19",
+      "storeId": "store-3",
+      "category": "Writing",
+      "name": "Highlighter Set",
+      "price": 2.25,
+      "inStock": true,
+      "image": "https://img.icons8.com/color/96/marker-pen.png",
+      "sizes": [
+        { "label": "4 Colors (Pastel)", "extraPrice": 0 },
+        { "label": "6 Colors (Neon)", "extraPrice": 1.0 }
+      ],
+      "extras": []
+    },
+    {
+      "id": "prod-20",
+      "storeId": "store-3",
+      "category": "Writing",
+      "name": "Mechanical Pencil 0.5mm",
+      "price": 2.0,
+      "inStock": false,
+      "image": "https://img.icons8.com/color/96/pencil.png",
+      "sizes": [
+        { "label": "0.5mm", "extraPrice": 0 },
+        { "label": "0.7mm", "extraPrice": 0 }
+      ],
+      "extras": [
+        { "label": "Extra Lead Tube", "extraPrice": 0.75 }
+      ]
+    },
+    {
+      "id": "prod-21",
+      "storeId": "store-3",
+      "category": "Accessories",
+      "name": "USB Flash Drive",
+      "price": 7.5,
+      "inStock": true,
+      "image": "https://img.icons8.com/color/96/usb-memory-stick.png",
+      "sizes": [
+        { "label": "32GB USB 3.0", "extraPrice": 0 },
+        { "label": "64GB USB 3.0", "extraPrice": 3.5 }
+      ],
+      "extras": [
+        { "label": "Keyring Strap", "extraPrice": 0.5 }
+      ]
+    },
+    {
+      "id": "prod-22",
+      "storeId": "store-3",
+      "category": "Accessories",
+      "name": "Scientific Calculator",
+      "price": 14.0,
+      "inStock": true,
+      "image": "https://img.icons8.com/color/96/calculator.png",
+      "sizes": [
+        { "label": "Standard Engineering", "extraPrice": 0 }
+      ],
+      "extras": [
+        { "label": "Protective Hard Case", "extraPrice": 1.5 }
+      ]
+    },
+    {
+      "id": "prod-23",
+      "storeId": "store-4",
+      "category": "Printed Packs",
+      "name": "Course Lecture Slides Pack",
+      "price": 2.0,
+      "inStock": true,
+      "image": "https://img.icons8.com/color/96/document.png",
+      "sizes": [
+        { "label": "B&W Double-Sided", "extraPrice": 0 },
+        { "label": "Color Double-Sided", "extraPrice": 2.5 }
+      ],
+      "extras": [
+        { "label": "Stapled", "extraPrice": 0.25 },
+        { "label": "Spiral Binding", "extraPrice": 1.5 }
+      ]
+    },
+    {
+      "id": "prod-24",
+      "storeId": "store-4",
+      "category": "Printed Packs",
+      "name": "Engineering Lab Manual",
+      "price": 4.5,
+      "inStock": true,
+      "image": "https://img.icons8.com/color/96/binders.png",
+      "sizes": [
+        { "label": "Standard A4", "extraPrice": 0 }
+      ],
+      "extras": [
+        { "label": "Clear Front Cover", "extraPrice": 0.5 }
+      ]
+    },
+    {
+      "id": "prod-25",
+      "storeId": "store-4",
+      "category": "Posters & Folders",
+      "name": "A3 Project Poster Print",
+      "price": 3.5,
+      "inStock": true,
+      "image": "https://img.icons8.com/color/96/blueprint.png",
+      "sizes": [
+        { "label": "A3 Matte", "extraPrice": 0 },
+        { "label": "A3 Glossy", "extraPrice": 1.0 }
+      ],
+      "extras": [
+        { "label": "Cardboard Tube", "extraPrice": 1.0 }
+      ]
+    },
+    {
+      "id": "prod-26",
+      "storeId": "store-4",
+      "category": "Posters & Folders",
+      "name": "Clear Document Folder",
+      "price": 0.75,
+      "inStock": true,
+      "image": "https://img.icons8.com/color/96/folder-invoices.png",
+      "sizes": [
+        { "label": "A4 Transparent", "extraPrice": 0 },
+        { "label": "A4 Blue", "extraPrice": 0 }
+      ],
+      "extras": []
+    }
+  ],
+  "buildings": [
+    { "id": "bldg-a", "name": "Building A - Administration" },
+    { "id": "bldg-b", "name": "Building B - Engineering" },
+    { "id": "bldg-c", "name": "Building C - Sciences" },
+    { "id": "bldg-d", "name": "Building D - Business" },
+    { "id": "bldg-e", "name": "Building E - Library" },
+    { "id": "bldg-g", "name": "Building G - Sports & Labs" }
+  ],
+  "deliverySlots": [
+    { "id": "slot-1", "label": "09:45 - 10:00", "startTime": "09:45" },
+    { "id": "slot-2", "label": "11:15 - 11:30", "startTime": "11:15" },
+    { "id": "slot-3", "label": "12:45 - 13:30", "startTime": "12:45" },
+    { "id": "slot-4", "label": "14:45 - 15:00", "startTime": "14:45" },
+    { "id": "slot-5", "label": "16:15 - 16:30", "startTime": "16:15" },
+    { "id": "slot-6", "label": "17:45 - 18:00", "startTime": "17:45" }
+  ],
+  "printingPricing": {
+    "maxPagesPerOrder": 200,
+    "pageRates": {
+      "bw": {
+        "single": 0.05,
+        "double": 0.04
+      },
+      "color": {
+        "single": 0.25,
+        "double": 0.20
+      }
+    },
+    "bindingRates": {
+      "none": 0.0,
+      "staple": 0.25,
+      "spiral": 1.5
+    }
+  }
+}
